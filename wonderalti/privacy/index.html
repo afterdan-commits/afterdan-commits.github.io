@@ -14,18 +14,18 @@
   <nav aria-label="Language / 언어"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a></nav>
   <article id="ko" lang="ko" aria-labelledby="ko-title">
     <h2 id="ko-title">개인정보처리방침</h2>
-    <p class="meta">시행일: <time datetime="2026-12-14">2026년 12월 14일</time></p>
+    <p class="meta">시행일: <time datetime="2026-12-26">2026년 12월 26일</time></p>
     <h3>운영자와 적용 범위</h3>
     <p>Team Wonder는 원더알티 - GPS 고도계를 제공합니다. 앱은 가입이나 로그인 없이 사용할 수 있습니다. Team Wonder는 고도 기록을 받는 자체 서버를 운영하지 않습니다. 아래 외부 기능을 사용할 때는 해당 제공업체에 요청 정보가 전달됩니다.</p>
     <h3>고도 측정과 저장 지점</h3>
     <p>위치 권한을 허용하면 앱을 사용하는 동안 기기의 위치, 고도, 정확도를 읽습니다. 지원하는 기기에서는 기압 센서 값도 읽습니다. 앱은 이 값으로 고도와 세션 통계를 계산합니다. 백그라운드 위치 권한은 요청하지 않습니다. 기기 설정에서 위치 권한을 철회할 수 있습니다.</p>
     <p>지점을 저장하면 앱이 좌표, 기록 시각, 고도, 정확도, 고도 출처와 해당하는 기압 기준 유형을 기기의 앱 저장소에 보관합니다. 보정값과 앱 설정도 기기에 저장합니다. 일부 저장 오류에 대비해 앱이 기기에 복구용 사본을 남길 수 있습니다.</p>
     <h3>공항 기압 조회와 수동 보정</h3>
-    <p>시작 시 자동 보정 조건을 충족하면 앱은 GPS 좌표를 0.1도 단위로 반올림한 뒤 주변 검색 범위를 만듭니다. 보정 화면을 열고 위치를 사용할 수 있으면 반올림 전의 GPS 좌표로 검색 범위를 만듭니다. 수동 입력 탭을 선택하기 전에 공항 조회가 시작될 수 있습니다.</p>
+    <p>앱을 열 때와 앱을 사용하는 동안 자동 보정 조건을 충족하면, 앱은 GPS 좌표를 0.1도 단위로 반올림한 뒤 주변 검색 범위를 만듭니다. 보정 화면을 열고 위치를 사용할 수 있으면 반올림 전의 GPS 좌표로 검색 범위를 만듭니다. 수동 입력 탭을 선택하기 전에 공항 조회가 시작될 수 있습니다.</p>
     <p>앱은 가까운 공항의 기압 관측값을 받기 위해 미국 Aviation Weather Center(aviationweather.gov)에 HTTPS로 검색 범위를 보냅니다. 수동 입력한 고도나 기압은 기기에서 보정에 사용합니다. 적용한 공항 기준에는 공항 코드, 관측 시각, 적용 시각과 기준 기압이 포함됩니다.</p>
     <h3>지도와 지형 고도</h3>
-    <p>온라인 지형도는 화면에 보이는 영역의 타일을 OpenTopoMap에서 가져옵니다. 지도가 현재 위치를 따라가면 요청 영역에서 현재 위치를 추정할 수 있습니다. 지도에서 지점을 선택하면 AWS Open Data의 Terrain Tiles에서 해당 영역의 타일을 가져와 기기에서 지형 고도를 계산합니다. 지도와 지형 고도 요청은 HTTPS로 전송됩니다.</p>
-    <p>공항·지도·지형 서비스에는 IP 주소와 요청 경로가 전달되며, 제공업체 정책에 따라 접속 기록이 남을 수 있습니다. 일부 지도 타일은 기기에 임시 저장됩니다. 지도 출처나 라이선스 링크를 열면 외부 브라우저가 해당 웹사이트에 연결합니다.</p>
+    <p>온라인 지형도는 화면에 보이는 영역의 타일을 OpenTopoMap에서 가져옵니다. 지도가 현재 위치를 따라가면 요청 영역에서 현재 위치를 추정할 수 있습니다. 홈 화면이나 큰 지도를 보는 동안 정확한 위치가 확인되면, 앱은 지면 고도를 표시하기 위해 AWS Open Data의 Terrain Tiles에서 현재 위치가 포함된 영역의 타일을 자동으로 가져옵니다. 이동하면 새 영역의 타일을 다시 요청할 수 있습니다. 지도에서 지점을 선택하면 그 지점이 포함된 영역의 타일을 가져옵니다. 고도는 기기에서 계산하며, 요청한 타일에서 대략적인 위치를 추정할 수 있습니다. 지도와 지형 고도 요청은 HTTPS로 전송됩니다.</p>
+    <p>공항·지도·지형 서비스에는 IP 주소와 요청 경로가 전달되며, 제공업체 정책에 따라 접속 기록이 남을 수 있습니다. 일부 지도 타일은 기기에 임시 저장됩니다. 저장 지점에서 ‘Google 지도에서 열기’를 누르면 해당 지점의 위도와 경도가 반올림 없이 Google 지도 앱이나 브라우저로 전달됩니다. 고도와 기록 시각은 전달하지 않습니다. 이후의 처리에는 Google 개인정보처리방침이 적용됩니다. 지도 출처나 라이선스 링크를 열면 외부 브라우저가 해당 웹사이트에 연결합니다.</p>
     <h3>시스템 백업과 기기 이전</h3>
     <p>Android의 백업 및 기기 이전 설정에 따라 저장 지점, 보정값, 설정과 복구용 사본이 백업되거나 복원될 수 있습니다. 앱에서 제공하는 별도의 클라우드 동기화 기능은 없습니다. 백업은 기기 설정과 시스템 백업 서비스에서 관리할 수 있습니다.</p>
     <h3>광고와 개인정보 선택</h3>
@@ -40,18 +40,18 @@
   </article>
   <article id="en" lang="en" aria-labelledby="en-title">
     <h2 id="en-title">Privacy policy</h2>
-    <p class="meta">Effective date: <time datetime="2026-12-14">December 14, 2026</time></p>
+    <p class="meta">Effective date: <time datetime="2026-12-26">December 26, 2026</time></p>
     <h3>Operator and scope</h3>
     <p>Team Wonder provides WonderAlti, a GPS altimeter. You can use the app without an account. Team Wonder operates no server that receives altitude records. External providers receive request data for the features below.</p>
     <h3>Altitude readings and saved points</h3>
     <p>If you allow location access, the app reads your device location, altitude, and accuracy while you use the app. On compatible devices, it also reads the barometer. The app uses these readings to calculate altitude and session statistics. The app requests no background location permission. You can revoke location permission in your device settings.</p>
     <p>If you save a point, the app stores its coordinates, time, altitude, accuracy, altitude source, and pressure reference type where applicable. The app stores calibration values and app settings on your device. The app can keep local recovery copies in case of storage errors.</p>
     <h3>Airport pressure lookup and manual calibration</h3>
-    <p>If startup calibration runs, the app rounds GPS coordinates to the nearest 0.1 degree to calculate a search area. If you open the calibration screen and location is available, the app uses unrounded GPS coordinates to calculate the search area. The screen can start an airport lookup before you select the manual tab.</p>
+    <p>When you open the app and while you use it, automatic calibration can run. The app then rounds GPS coordinates to the nearest 0.1 degree to calculate a search area. If you open the calibration screen and location is available, the app uses unrounded GPS coordinates to calculate the search area. The screen can start an airport lookup before you select the manual tab.</p>
     <p>The app sends the search area over HTTPS to the U.S. Aviation Weather Center at aviationweather.gov for nearby airport pressure reports. The app uses manual altitude or pressure entries on your device. A saved airport reference includes the airport code, observation time, time applied, and reference pressure.</p>
     <h3>Maps and terrain elevation</h3>
-    <p>The online map requests tiles for the area in view from OpenTopoMap. If the map follows your location, the request area can indicate where you are. If you select a point, the app requests tiles for that area from AWS Open Data Terrain Tiles and calculates elevation on your device. The app sends map and terrain requests over HTTPS.</p>
-    <p>Airport, map, and terrain providers receive your IP address and request paths. Their policies govern any access logs that they keep. The app can cache map tiles on your device. If you open a map credit or license link, your browser connects to that website.</p>
+    <p>The online map requests tiles for the area in view from OpenTopoMap. If the map follows your location, the request area can indicate where you are. While you view Home or the full map with a precise location, the app automatically requests tiles for the area that contains your current position from AWS Open Data Terrain Tiles to show ground elevation. It can request tiles for a new area when you move. If you select a point, the app requests tiles for the area that contains that point. The app calculates elevation on your device. The requested tiles can indicate your approximate location. The app sends map and terrain requests over HTTPS.</p>
+    <p>Airport, map, and terrain providers receive your IP address and request paths. Their policies govern any access logs that they keep. The app can cache map tiles on your device. If you tap Open in Google Maps on a saved point, the app passes the unrounded latitude and longitude of that point to the Google Maps app or your browser. It does not pass the altitude or the time. The Google Privacy Policy applies to that data. If you open a map credit or license link, your browser connects to that website.</p>
     <h3>System backup and device transfer</h3>
     <p>Android can back up or restore saved points, calibration values, settings, and recovery copies under your backup or device transfer settings. The app has no separate cloud sync feature. Use your device settings and system backup service to manage those backups.</p>
     <h3>Ads and privacy choices</h3>
